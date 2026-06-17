@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task‑05 • Weather App</title>
+  <link rel="stylesheet" href="p5.css">
+</head>
+<body>
+  <main class="weather-container">
+    <header>
+      <h1>Weather App</h1>
+      <div class="controls">
+        <input type="text" id="cityInput" placeholder="Enter city name">
+        <button id="fetchBtn">Get Weather</button>
+      </div>
+    </header>
+    <section id="weatherInfo" class="weather-info hidden">
+      <div class="location"></div>
+      <div class="temp"><span class="value"></span>°<span class="unit">C</span></div>
+      <div class="description"></div>
+      <div class="details">
+        <div>Feels like: <span class="feels">--</span>°C</div>
+        <div>Humidity: <span class="humidity">--</span>%</div>
+        <div>Wind: <span class="wind">--</span> m/s</div>
+      </div>
+    </section>
+  </main>
+  <script src="p5.js"></script>
+</body>
+</html>
